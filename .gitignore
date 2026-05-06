@@ -1,0 +1,34 @@
+# Build artifacts
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.zip
+*.msi
+
+# MSVC
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Bundled gh CLI (local auth helper)
+/gh/
+
+# Editor
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.bak
+*.log
